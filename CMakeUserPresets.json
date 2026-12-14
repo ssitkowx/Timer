@@ -4,6 +4,6 @@
         "conan": {}
     },
     "include": [
-        "Build/Debug/generators/CMakePresets.json"
+        "build/Debug/generators/CMakePresets.json"
     ]
 }
